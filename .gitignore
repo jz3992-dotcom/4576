@@ -1,0 +1,21 @@
+data/**
+!data/**/
+!data/**/.gitkeep
+results/**
+!results/**/
+!results/**/.gitkeep
+.env
+.pgpass
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Committed outputs of the submitted run (everything else in results/ is regenerated)
+!results/replication/tables/*.csv
+!results/replication/figures/*.png
+!results/logs/*.log
+!results/logs/full_run_20261102/*.log
