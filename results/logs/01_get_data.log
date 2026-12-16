@@ -1,0 +1,47 @@
+2026-12-14 19:14:59,423 01_get_data INFO saved crsp_msf.parquet: 3972991 rows
+2026-12-14 19:15:00,362 01_get_data INFO saved crsp_msedelist.parquet: 38843 rows
+2026-12-14 19:15:00,397 01_get_data INFO saved crsp_msi.parquet: 754 rows
+2026-12-14 19:15:00,425 01_get_data INFO saved ff_monthly.parquet: 1204 rows
+2026-12-14 19:15:26,980 01_get_data INFO saved daily 1974: 1367416 rows
+2026-12-14 19:15:49,340 01_get_data INFO saved daily 1975: 1331161 rows
+2026-12-14 19:16:14,329 01_get_data INFO saved daily 1976: 1328742 rows
+2026-12-14 19:16:32,633 01_get_data INFO saved daily 1977: 1316097 rows
+2026-12-14 19:16:48,063 01_get_data INFO saved daily 1978: 1286071 rows
+2026-12-14 19:17:02,332 01_get_data INFO saved daily 1979: 1269853 rows
+2026-12-14 19:17:18,852 01_get_data INFO saved daily 1980: 1278480 rows
+2026-12-14 19:17:36,763 01_get_data INFO saved daily 1981: 1362211 rows
+2026-12-14 19:17:55,079 01_get_data INFO saved daily 1982: 1406033 rows
+2026-12-14 19:18:05,837 01_get_data INFO saved daily 1983: 1492752 rows
+2026-12-14 19:18:17,279 01_get_data INFO saved daily 1984: 1625029 rows
+2026-12-14 19:18:29,151 01_get_data INFO saved daily 1985: 1618406 rows
+2026-12-14 19:18:42,145 01_get_data INFO saved daily 1986: 1667667 rows
+2026-12-14 19:18:55,644 01_get_data INFO saved daily 1987: 1798743 rows
+2026-12-14 19:19:09,491 01_get_data INFO saved daily 1988: 1816951 rows
+2026-12-14 19:19:21,204 01_get_data INFO saved daily 1989: 1760454 rows
+2026-12-14 19:19:33,343 01_get_data INFO saved daily 1990: 1740913 rows
+2026-12-14 19:19:45,597 01_get_data INFO saved daily 1991: 1721774 rows
+2026-12-14 19:19:58,617 01_get_data INFO saved daily 1992: 1773305 rows
+2026-12-14 19:20:11,961 01_get_data INFO saved daily 1993: 1874479 rows
+2026-12-14 19:20:27,842 01_get_data INFO saved daily 1994: 2055083 rows
+2026-12-14 19:20:42,936 01_get_data INFO saved daily 1995: 2113712 rows
+2026-12-14 19:21:02,720 01_get_data INFO saved daily 1996: 2246600 rows
+2026-12-14 19:21:23,060 01_get_data INFO saved daily 1997: 2322247 rows
+2026-12-14 19:21:43,740 01_get_data INFO saved daily 1998: 2289280 rows
+2026-12-14 19:21:59,564 01_get_data INFO saved daily 1999: 2177900 rows
+2026-12-14 19:22:14,324 01_get_data INFO saved daily 2000: 2134351 rows
+2026-12-14 19:22:29,006 01_get_data INFO saved daily 2001: 1965766 rows
+2026-12-14 19:22:43,609 01_get_data INFO saved daily 2002: 1864070 rows
+2026-12-14 19:22:56,525 01_get_data INFO saved daily 2003: 1766517 rows
+2026-12-14 19:23:09,210 01_get_data INFO saved daily 2004: 1737946 rows
+2026-12-14 19:23:23,171 01_get_data INFO saved daily 2005: 1739746 rows
+2026-12-14 19:23:36,476 01_get_data INFO saved daily 2006: 1736814 rows
+2026-12-14 19:23:50,442 01_get_data INFO saved daily 2007: 1773601 rows
+2026-12-14 19:24:02,709 01_get_data INFO saved daily 2008: 1778854 rows
+2026-12-14 19:24:15,094 01_get_data INFO saved daily 2009: 1696613 rows
+2026-12-14 19:24:26,884 01_get_data INFO saved daily 2010: 1687080 rows
+2026-12-14 19:24:38,917 01_get_data INFO saved daily 2011: 1706370 rows
+2026-12-14 19:24:51,008 01_get_data INFO saved daily 2012: 1700894 rows
+2026-12-14 19:25:04,001 01_get_data INFO saved daily 2013: 1708854 rows
+2026-12-14 19:25:16,781 01_get_data INFO saved daily 2014: 1770662 rows
+2026-12-14 19:25:32,814 01_get_data INFO saved daily 2015: 1820358 rows
+2026-12-14 19:25:48,068 01_get_data INFO saved daily 2016: 1828555 rows

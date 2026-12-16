@@ -1,0 +1,96 @@
+2026-12-14 19:32:28,991 02_build_dataset INFO === stage returns ===
+2026-12-14 19:32:34,113 02_build_dataset INFO spreads from dsf_1974.parquet
+2026-12-14 19:32:34,288 02_build_dataset INFO spreads from dsf_1975.parquet
+2026-12-14 19:32:34,465 02_build_dataset INFO spreads from dsf_1976.parquet
+2026-12-14 19:32:34,638 02_build_dataset INFO spreads from dsf_1977.parquet
+2026-12-14 19:32:34,807 02_build_dataset INFO spreads from dsf_1978.parquet
+2026-12-14 19:32:34,976 02_build_dataset INFO spreads from dsf_1979.parquet
+2026-12-14 19:32:35,153 02_build_dataset INFO spreads from dsf_1980.parquet
+2026-12-14 19:32:35,339 02_build_dataset INFO spreads from dsf_1981.parquet
+2026-12-14 19:32:35,529 02_build_dataset INFO spreads from dsf_1982.parquet
+2026-12-14 19:32:35,739 02_build_dataset INFO spreads from dsf_1983.parquet
+2026-12-14 19:32:35,964 02_build_dataset INFO spreads from dsf_1984.parquet
+2026-12-14 19:32:36,194 02_build_dataset INFO spreads from dsf_1985.parquet
+2026-12-14 19:32:36,442 02_build_dataset INFO spreads from dsf_1986.parquet
+2026-12-14 19:32:36,704 02_build_dataset INFO spreads from dsf_1987.parquet
+2026-12-14 19:32:36,958 02_build_dataset INFO spreads from dsf_1988.parquet
+2026-12-14 19:32:37,202 02_build_dataset INFO spreads from dsf_1989.parquet
+2026-12-14 19:32:37,442 02_build_dataset INFO spreads from dsf_1990.parquet
+2026-12-14 19:32:37,682 02_build_dataset INFO spreads from dsf_1991.parquet
+2026-12-14 19:32:37,940 02_build_dataset INFO spreads from dsf_1992.parquet
+2026-12-14 19:32:38,214 02_build_dataset INFO spreads from dsf_1993.parquet
+2026-12-14 19:32:38,568 02_build_dataset INFO spreads from dsf_1994.parquet
+2026-12-14 19:32:38,877 02_build_dataset INFO spreads from dsf_1995.parquet
+2026-12-14 19:32:39,203 02_build_dataset INFO spreads from dsf_1996.parquet
+2026-12-14 19:32:39,654 02_build_dataset INFO spreads from dsf_1997.parquet
+2026-12-14 19:32:39,984 02_build_dataset INFO spreads from dsf_1998.parquet
+2026-12-14 19:32:40,289 02_build_dataset INFO spreads from dsf_1999.parquet
+2026-12-14 19:32:40,574 02_build_dataset INFO spreads from dsf_2000.parquet
+2026-12-14 19:32:40,828 02_build_dataset INFO spreads from dsf_2001.parquet
+2026-12-14 19:32:41,074 02_build_dataset INFO spreads from dsf_2002.parquet
+2026-12-14 19:32:41,307 02_build_dataset INFO spreads from dsf_2003.parquet
+2026-12-14 19:32:41,539 02_build_dataset INFO spreads from dsf_2004.parquet
+2026-12-14 19:32:41,775 02_build_dataset INFO spreads from dsf_2005.parquet
+2026-12-14 19:32:42,013 02_build_dataset INFO spreads from dsf_2006.parquet
+2026-12-14 19:32:42,266 02_build_dataset INFO spreads from dsf_2007.parquet
+2026-12-14 19:32:42,508 02_build_dataset INFO spreads from dsf_2008.parquet
+2026-12-14 19:32:42,732 02_build_dataset INFO spreads from dsf_2009.parquet
+2026-12-14 19:32:42,959 02_build_dataset INFO spreads from dsf_2010.parquet
+2026-12-14 19:32:43,199 02_build_dataset INFO spreads from dsf_2011.parquet
+2026-12-14 19:32:43,425 02_build_dataset INFO spreads from dsf_2012.parquet
+2026-12-14 19:32:43,669 02_build_dataset INFO spreads from dsf_2013.parquet
+2026-12-14 19:32:43,929 02_build_dataset INFO spreads from dsf_2014.parquet
+2026-12-14 19:32:44,182 02_build_dataset INFO spreads from dsf_2015.parquet
+2026-12-14 19:32:44,434 02_build_dataset INFO spreads from dsf_2016.parquet
+2026-12-14 19:32:44,794 02_build_dataset INFO === stage rank ===
+2026-12-14 19:34:04,670 02_build_dataset INFO === stage returns ===
+2026-12-14 19:34:09,417 02_build_dataset INFO spreads from dsf_1974.parquet
+2026-12-14 19:34:09,597 02_build_dataset INFO spreads from dsf_1975.parquet
+2026-12-14 19:34:09,772 02_build_dataset INFO spreads from dsf_1976.parquet
+2026-12-14 19:34:09,950 02_build_dataset INFO spreads from dsf_1977.parquet
+2026-12-14 19:34:10,122 02_build_dataset INFO spreads from dsf_1978.parquet
+2026-12-14 19:34:10,292 02_build_dataset INFO spreads from dsf_1979.parquet
+2026-12-14 19:34:10,468 02_build_dataset INFO spreads from dsf_1980.parquet
+2026-12-14 19:34:10,657 02_build_dataset INFO spreads from dsf_1981.parquet
+2026-12-14 19:34:10,849 02_build_dataset INFO spreads from dsf_1982.parquet
+2026-12-14 19:34:11,061 02_build_dataset INFO spreads from dsf_1983.parquet
+2026-12-14 19:34:11,308 02_build_dataset INFO spreads from dsf_1984.parquet
+2026-12-14 19:34:11,531 02_build_dataset INFO spreads from dsf_1985.parquet
+2026-12-14 19:34:11,773 02_build_dataset INFO spreads from dsf_1986.parquet
+2026-12-14 19:34:12,033 02_build_dataset INFO spreads from dsf_1987.parquet
+2026-12-14 19:34:12,286 02_build_dataset INFO spreads from dsf_1988.parquet
+2026-12-14 19:34:12,524 02_build_dataset INFO spreads from dsf_1989.parquet
+2026-12-14 19:34:12,759 02_build_dataset INFO spreads from dsf_1990.parquet
+2026-12-14 19:34:12,988 02_build_dataset INFO spreads from dsf_1991.parquet
+2026-12-14 19:34:13,248 02_build_dataset INFO spreads from dsf_1992.parquet
+2026-12-14 19:34:13,547 02_build_dataset INFO spreads from dsf_1993.parquet
+2026-12-14 19:34:13,843 02_build_dataset INFO spreads from dsf_1994.parquet
+2026-12-14 19:34:14,140 02_build_dataset INFO spreads from dsf_1995.parquet
+2026-12-14 19:34:14,472 02_build_dataset INFO spreads from dsf_1996.parquet
+2026-12-14 19:34:14,815 02_build_dataset INFO spreads from dsf_1997.parquet
+2026-12-14 19:34:15,175 02_build_dataset INFO spreads from dsf_1998.parquet
+2026-12-14 19:34:15,540 02_build_dataset INFO spreads from dsf_1999.parquet
+2026-12-14 19:34:15,846 02_build_dataset INFO spreads from dsf_2000.parquet
+2026-12-14 19:34:16,106 02_build_dataset INFO spreads from dsf_2001.parquet
+2026-12-14 19:34:16,353 02_build_dataset INFO spreads from dsf_2002.parquet
+2026-12-14 19:34:16,589 02_build_dataset INFO spreads from dsf_2003.parquet
+2026-12-14 19:34:16,824 02_build_dataset INFO spreads from dsf_2004.parquet
+2026-12-14 19:34:17,066 02_build_dataset INFO spreads from dsf_2005.parquet
+2026-12-14 19:34:17,315 02_build_dataset INFO spreads from dsf_2006.parquet
+2026-12-14 19:34:17,580 02_build_dataset INFO spreads from dsf_2007.parquet
+2026-12-14 19:34:17,835 02_build_dataset INFO spreads from dsf_2008.parquet
+2026-12-14 19:34:18,063 02_build_dataset INFO spreads from dsf_2009.parquet
+2026-12-14 19:34:18,295 02_build_dataset INFO spreads from dsf_2010.parquet
+2026-12-14 19:34:18,543 02_build_dataset INFO spreads from dsf_2011.parquet
+2026-12-14 19:34:18,776 02_build_dataset INFO spreads from dsf_2012.parquet
+2026-12-14 19:34:19,027 02_build_dataset INFO spreads from dsf_2013.parquet
+2026-12-14 19:34:19,280 02_build_dataset INFO spreads from dsf_2014.parquet
+2026-12-14 19:34:19,547 02_build_dataset INFO spreads from dsf_2015.parquet
+2026-12-14 19:34:19,811 02_build_dataset INFO spreads from dsf_2016.parquet
+2026-12-14 19:34:20,156 02_build_dataset INFO === stage rank ===
+2026-12-14 19:34:24,421 02_build_dataset INFO GKX characteristics in sample window: 3760033 rows, 94 characteristics
+2026-12-14 19:34:47,160 02_build_dataset INFO rank transform done
+2026-12-14 19:34:59,524 02_build_dataset INFO === stage panel ===
+2026-12-14 19:35:01,099 02_build_dataset INFO dropped 5 rows without a valid next-month return
+2026-12-14 19:35:06,516 02_build_dataset INFO panel: 3740948 stock-months, 718 return months, 168 features
+2026-12-14 19:35:22,768 02_build_dataset INFO done: 3740948 stock-months, 718 months

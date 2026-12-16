@@ -1,0 +1,36 @@
+2026-11-02 04:50:53,250 panel INFO design: 3759996 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-11-02 04:50:55,525 models INFO nn: compute device = cuda
+2026-11-02 04:51:52,843 models INFO nn 1987: n_train=477360 n_val=773881 n_test=83323 p=920 best={'l1': 0.001, 'learning_rate': 0.01}
+2026-11-02 04:52:42,476 models INFO nn 1988: n_train=536058 n_val=798506 n_test=84713 p=920 best={'l1': 0.0001, 'learning_rate': 0.001}
+2026-11-02 04:53:36,908 models INFO nn 1989: n_train=595067 n_val=824210 n_test=82317 p=920 best={'l1': 0.0001, 'learning_rate': 0.001}
+2026-11-02 04:54:32,663 models INFO nn 1990: n_train=654492 n_val=847102 n_test=81176 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 04:55:30,305 models INFO nn 1991: n_train=712707 n_val=870063 n_test=80129 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 04:56:30,698 models INFO nn 1992: n_train=770389 n_val=892510 n_test=82064 p=920 best={'l1': 0.0001, 'learning_rate': 0.001}
+2026-11-02 04:57:38,698 models INFO nn 1993: n_train=828528 n_val=916435 n_test=86820 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-11-02 04:58:58,033 models INFO nn 1994: n_train=890586 n_val=941197 n_test=96020 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:00:11,288 models INFO nn 1995: n_train=954878 n_val=972925 n_test=98881 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:01:48,935 models INFO nn 1996: n_train=1023568 n_val=1003116 n_test=104468 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:03:40,126 models INFO nn 1997: n_train=1098927 n_val=1032225 n_test=108716 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:05:50,123 models INFO nn 1998: n_train=1174264 n_val=1065604 n_test=107686 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:08:05,011 models INFO nn 1999: n_train=1251241 n_val=1096313 n_test=101881 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:10:25,031 models INFO nn 2000: n_train=1334564 n_val=1114871 n_test=99693 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:12:50,483 models INFO nn 2001: n_train=1419277 n_val=1129851 n_test=93103 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:15:28,257 models INFO nn 2002: n_train=1501594 n_val=1140637 n_test=86606 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:17:55,324 models INFO nn 2003: n_train=1582770 n_val=1146067 n_test=81646 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:20:48,268 models INFO nn 2004: n_train=1662899 n_val=1147584 n_test=80294 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:23:44,843 models INFO nn 2005: n_train=1744963 n_val=1145814 n_test=80738 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:27:15,719 models INFO nn 2006: n_train=1831783 n_val=1139732 n_test=81021 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 05:30:39,699 models INFO nn 2007: n_train=1927803 n_val=1124733 n_test=82261 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-11-02 05:34:14,399 models INFO nn 2008: n_train=2026684 n_val=1108113 n_test=78859 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 05:38:10,408 models INFO nn 2009: n_train=2131152 n_val=1082504 n_test=70651 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 05:42:40,338 models INFO nn 2010: n_train=2239868 n_val=1044439 n_test=68716 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 05:50:48,806 models INFO nn 2011: n_train=2347554 n_val=1005469 n_test=67863 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 06:01:56,104 models INFO nn 2012: n_train=2449435 n_val=971451 n_test=66810 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 06:15:10,072 models INFO nn 2013: n_train=2549128 n_val=938568 n_test=66099 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 06:30:27,263 models INFO nn 2014: n_train=2642231 n_val=911564 n_test=67983 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-11-02 06:40:08,237 models INFO nn 2015: n_train=2728837 n_val=892941 n_test=69436 p=920 best={'l1': 0.001, 'learning_rate': 0.01}
+2026-11-02 06:45:17,138 models INFO nn 2016: n_train=2810483 n_val=880731 n_test=68782 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-11-02 06:45:39,531 pipeline INFO table tables/tuning_log.csv
+2026-11-02 06:45:42,183 pipeline INFO table tables/table1_r2_oos.csv
+2026-11-02 06:45:46,538 pipeline INFO table tables/decile_spread_performance.csv
+2026-11-02 06:45:46,960 03_replicate INFO replication done

@@ -1,0 +1,23 @@
+System
+  Windows-10-10.0.26200-SP0 | Python 3.11.14 | 32 logical cores
+  OK       RAM 68 GB (need about 32 GB or more for GBRT+H)
+Packages
+  OK       numpy 2.4.2
+  OK       pandas 3.0.0
+  OK       pyarrow 23.0.0
+  OK       lightgbm 4.6.0
+  OK       torch 2.10.0+cu128
+  OK       yaml 6.0.3
+  OK       statsmodels 0.14.6
+  OK       gkx package importable
+GPU
+  OK       NVIDIA GeForce RTX 5090, compute capability 12.0, 34 GB, torch 2.10.0+cu128, CUDA 12.8
+  OK       GPU matmul test ran (-18154.4)
+Input files
+  data/processed incomplete -> step 02 must run; checking data/raw:
+  OK       data/raw/goyal_monthly.csv
+  OK       data/raw/ff_monthly.csv
+  OK       data/raw/datashare (csv or parquet)
+  OK       data/raw CRSP monthly file
+
+All checks passed.

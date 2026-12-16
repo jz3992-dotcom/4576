@@ -1,0 +1,11 @@
+2026-11-02 01:42:01,496 02_build_dataset INFO === stage returns ===
+2026-11-02 01:42:09,618 data INFO web query: 4027603 rows, 31393 permnos, 24116 delisting rows, 719 market months
+2026-11-02 01:42:14,990 data INFO monthly returns: 3819232 rows, 29946 permnos; delisting months with missing DLRET: 172
+2026-11-02 01:42:16,073 02_build_dataset WARNING no daily data: spread-based costs will be unavailable
+2026-11-02 01:42:16,154 02_build_dataset INFO === stage rank ===
+2026-11-02 01:42:19,659 02_build_dataset INFO GKX characteristics in sample window: 3760033 rows, 94 characteristics
+2026-11-02 01:42:44,741 02_build_dataset INFO rank transform done
+2026-11-02 01:43:04,226 02_build_dataset INFO === stage panel ===
+2026-11-02 01:43:06,757 02_build_dataset INFO dropped 7 rows without a valid next-month return
+2026-11-02 01:43:09,698 02_build_dataset INFO panel: 3759996 stock-months, 718 return months, 168 features
+2026-11-02 01:43:32,355 02_build_dataset INFO done: 3759996 stock-months, 718 months

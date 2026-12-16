@@ -1,0 +1,9 @@
+Running unchanged 03_replicate.py: 
+2026-11-02 07:45:25,623 panel INFO design: 3759996 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-11-02 07:45:25,668 models INFO enet: compute device = cuda
+2026-11-02 07:45:26,736 models INFO nn: compute device = cuda
+2026-11-02 07:46:01,424 pipeline INFO table tables/tuning_log.csv
+2026-11-02 07:46:05,031 pipeline INFO table tables/table1_r2_oos.csv
+2026-11-02 07:46:05,236 pipeline INFO table tables/diebold_mariano_vs_enet.csv
+2026-11-02 07:46:10,946 pipeline INFO table tables/decile_spread_performance.csv
+2026-11-02 07:46:11,236 03_replicate INFO replication done

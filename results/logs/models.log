@@ -1,0 +1,176 @@
+2026-12-14 19:59:58,174 models INFO enet: compute device = cpu
+2026-12-14 19:59:58,223 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 19:59:58,271 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 19:59:59,889 models INFO enet_w0: compute device = cpu
+2026-12-14 19:59:59,935 models INFO enet_w0 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 19:59:59,983 models INFO enet_w0 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:00,260 models INFO enet: compute device = cpu
+2026-12-14 20:00:00,304 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:00,360 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:09,568 models INFO enet: compute device = cpu
+2026-12-14 20:00:09,619 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:09,667 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:10,238 models INFO gbrt 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 47}
+2026-12-14 20:00:10,618 models INFO gbrt 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 46}
+2026-12-14 20:00:10,621 models INFO nn: compute device = cpu
+2026-12-14 20:00:11,721 models INFO nn 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:00:11,804 models INFO nn 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:00:12,646 models INFO enet_volx: compute device = cpu
+2026-12-14 20:00:12,703 models INFO enet_volx 1987: n_train=25680 n_val=17280 n_test=1440 p=29 best={'lambda': 0.001}
+2026-12-14 20:00:12,772 models INFO enet_volx 1988: n_train=27120 n_val=17280 n_test=1440 p=29 best={'lambda': 0.001}
+2026-12-14 20:00:12,773 models INFO enet_regspec_0: compute device = cpu
+2026-12-14 20:00:12,779 models WARNING enet_regspec_0 1987: empty split, skipped
+2026-12-14 20:00:12,810 models INFO enet_regspec_0 1988: n_train=16200 n_val=6120 n_test=120 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:12,810 models INFO enet_regspec_1: compute device = cpu
+2026-12-14 20:00:12,833 models INFO enet_regspec_1 1987: n_train=10800 n_val=10560 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:12,859 models INFO enet_regspec_1 1988: n_train=10920 n_val=11160 n_test=1320 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:19,762 models INFO enet: compute device = cpu
+2026-12-14 20:00:19,809 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:19,858 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:20,197 models INFO enet_w0: compute device = cpu
+2026-12-14 20:00:20,240 models INFO enet_w0 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:20,285 models INFO enet_w0 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:20,561 models INFO enet: compute device = cpu
+2026-12-14 20:00:20,612 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:20,657 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:23,749 models INFO enet: compute device = torch_cpu
+2026-12-14 20:00:23,832 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:23,918 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:00:23,920 models INFO nn: compute device = torch_cpu
+2026-12-14 20:00:23,992 models INFO nn 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:00:24,068 models INFO nn 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:02:40,969 models INFO enet: compute device = cpu
+2026-12-14 20:02:41,028 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:02:41,097 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:02:43,074 models INFO gbrt 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 47}
+2026-12-14 20:02:43,389 models INFO gbrt 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 46}
+2026-12-14 20:02:43,392 models INFO nn: compute device = cpu
+2026-12-14 20:02:51,960 models INFO nn 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:02:52,072 models INFO nn 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:02:54,352 models INFO enet_volx: compute device = cpu
+2026-12-14 20:02:54,420 models INFO enet_volx 1987: n_train=25680 n_val=17280 n_test=1440 p=29 best={'lambda': 0.001}
+2026-12-14 20:02:54,501 models INFO enet_volx 1988: n_train=27120 n_val=17280 n_test=1440 p=29 best={'lambda': 0.001}
+2026-12-14 20:02:54,503 models INFO enet_regspec_0: compute device = cpu
+2026-12-14 20:02:54,509 models WARNING enet_regspec_0 1987: empty split, skipped
+2026-12-14 20:02:54,546 models INFO enet_regspec_0 1988: n_train=16200 n_val=6120 n_test=120 p=23 best={'lambda': 0.001}
+2026-12-14 20:02:54,547 models INFO enet_regspec_1: compute device = cpu
+2026-12-14 20:02:54,575 models INFO enet_regspec_1 1987: n_train=10800 n_val=10560 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:02:54,606 models INFO enet_regspec_1 1988: n_train=10920 n_val=11160 n_test=1320 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:00,409 models INFO enet: compute device = cpu
+2026-12-14 20:03:00,462 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:00,518 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:00,883 models INFO enet_w0: compute device = cpu
+2026-12-14 20:03:00,938 models INFO enet_w0 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:00,995 models INFO enet_w0 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:01,226 models INFO enet: compute device = cpu
+2026-12-14 20:03:01,277 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:01,339 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:04,318 models INFO enet: compute device = torch_cpu
+2026-12-14 20:03:04,432 models INFO enet 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:04,525 models INFO enet 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'lambda': 0.001}
+2026-12-14 20:03:04,527 models INFO nn: compute device = torch_cpu
+2026-12-14 20:03:04,628 models INFO nn 1987: n_train=25680 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:03:04,720 models INFO nn 1988: n_train=27120 n_val=17280 n_test=1440 p=23 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-14 20:06:39,231 models INFO enet: compute device = cpu
+2026-12-14 20:13:16,025 models INFO enet 1987: n_train=475907 n_val=770570 n_test=82945 p=920 best={'lambda': 0.01}
+2026-12-14 20:21:16,834 models INFO enet 1988: n_train=534471 n_val=794951 n_test=84185 p=920 best={'lambda': 0.032}
+2026-12-14 20:29:35,552 models INFO enet 1989: n_train=593333 n_val=820274 n_test=81865 p=920 best={'lambda': 0.032}
+2026-12-14 20:39:15,414 models INFO enet 1990: n_train=652574 n_val=842898 n_test=80783 p=920 best={'lambda': 0.032}
+2026-12-14 20:49:23,122 models INFO enet 1991: n_train=710546 n_val=865709 n_test=79789 p=920 best={'lambda': 0.032}
+2026-12-14 20:59:23,465 models INFO enet 1992: n_train=767985 n_val=888059 n_test=81614 p=920 best={'lambda': 0.032}
+2026-12-14 21:10:56,943 models INFO enet 1993: n_train=825896 n_val=911762 n_test=86542 p=920 best={'lambda': 0.032}
+2026-12-14 21:22:24,236 models INFO enet 1994: n_train=887734 n_val=936466 n_test=95631 p=920 best={'lambda': 0.032}
+2026-12-14 21:35:25,820 models INFO enet 1995: n_train=951713 n_val=968118 n_test=98394 p=920 best={'lambda': 0.032}
+2026-12-14 23:01:34,297 models INFO enet 1996: n_train=1020094 n_val=998131 n_test=103935 p=920 best={'lambda': 0.1}
+2026-12-14 23:15:42,827 models INFO enet 1997: n_train=1095083 n_val=1027077 n_test=108049 p=920 best={'lambda': 0.1}
+2026-12-14 23:30:39,209 models INFO enet 1998: n_train=1170006 n_val=1060203 n_test=106783 p=920 best={'lambda': 0.1}
+2026-12-14 23:46:23,564 models INFO enet 1999: n_train=1246477 n_val=1090515 n_test=100964 p=920 best={'lambda': 0.1}
+2026-12-15 00:02:35,830 models INFO enet 2000: n_train=1329422 n_val=1108534 n_test=98810 p=920 best={'lambda': 0.0032}
+2026-12-15 00:20:03,136 models INFO enet 2001: n_train=1413607 n_val=1123159 n_test=92269 p=920 best={'lambda': 0.0032}
+2026-12-15 00:37:50,404 models INFO enet 2002: n_train=1495472 n_val=1133563 n_test=85997 p=920 best={'lambda': 0.0032}
+2026-12-15 00:57:07,695 models INFO enet 2003: n_train=1576255 n_val=1138777 n_test=81129 p=920 best={'lambda': 0.0032}
+2026-12-15 01:17:25,610 models INFO enet 2004: n_train=1656044 n_val=1140117 n_test=79924 p=920 best={'lambda': 0.0032}
+2026-12-15 01:37:40,429 models INFO enet 2005: n_train=1737658 n_val=1138427 n_test=80320 p=920 best={'lambda': 0.001}
+2026-12-15 01:59:39,096 models INFO enet 2006: n_train=1824200 n_val=1132205 n_test=80634 p=920 best={'lambda': 0.001}
+2026-12-15 02:22:49,897 models INFO enet 2007: n_train=1919831 n_val=1117208 n_test=81731 p=920 best={'lambda': 0.001}
+2026-12-15 02:45:32,632 models INFO enet 2008: n_train=2018225 n_val=1100545 n_test=78419 p=920 best={'lambda': 0.001}
+2026-12-15 03:11:21,222 models INFO enet 2009: n_train=2122160 n_val=1075029 n_test=70232 p=920 best={'lambda': 0.001}
+2026-12-15 03:37:20,150 models INFO enet 2010: n_train=2230209 n_val=1037212 n_test=68376 p=920 best={'lambda': 0.001}
+2026-12-15 04:08:40,268 models INFO enet 2011: n_train=2336992 n_val=998805 n_test=67560 p=920 best={'lambda': 0.001}
+2026-12-15 04:38:09,295 models INFO enet 2012: n_train=2437956 n_val=965401 n_test=66484 p=920 best={'lambda': 0.0032}
+2026-12-15 05:09:05,375 models INFO enet 2013: n_train=2536766 n_val=933075 n_test=65823 p=920 best={'lambda': 0.0032}
+2026-12-15 05:43:06,116 models INFO enet 2014: n_train=2629035 n_val=906629 n_test=67723 p=920 best={'lambda': 0.0032}
+2026-12-15 06:15:54,499 models INFO enet 2015: n_train=2715032 n_val=888355 n_test=69141 p=920 best={'lambda': 0.0032}
+2026-12-15 06:49:28,913 models INFO enet 2016: n_train=2796161 n_val=876367 n_test=68420 p=920 best={'lambda': 0.0032}
+2026-12-15 12:37:51,558 models INFO enet: compute device = cpu
+2026-12-15 12:38:18,293 models INFO enet: compute device = cpu
+2026-12-15 12:40:08,220 models INFO enet: compute device = cpu
+2026-12-15 12:43:01,429 models INFO enet: compute device = cpu
+2026-12-15 12:44:59,823 models INFO enet: compute device = cpu
+2026-12-15 12:48:26,298 models INFO gbrt 1987: n_train=475907 n_val=770570 n_test=82945 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 1}
+2026-12-15 12:52:10,937 models INFO gbrt 1988: n_train=534471 n_val=794951 n_test=84185 p=920 best={'max_depth': 1, 'learning_rate': 0.01, 'n_trees': 11}
+2026-12-15 12:56:36,401 models INFO gbrt 1989: n_train=593333 n_val=820274 n_test=81865 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 2}
+2026-12-15 13:01:33,980 models INFO gbrt 1990: n_train=652574 n_val=842898 n_test=80783 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-12-15 13:06:59,862 models INFO gbrt 1991: n_train=710546 n_val=865709 n_test=79789 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 10}
+2026-12-15 13:12:51,420 models INFO gbrt 1992: n_train=767985 n_val=888059 n_test=81614 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-12-15 13:19:11,641 models INFO gbrt 1993: n_train=825896 n_val=911762 n_test=86542 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 15}
+2026-12-15 13:26:05,120 models INFO gbrt 1994: n_train=887734 n_val=936466 n_test=95631 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 4}
+2026-12-15 13:33:38,711 models INFO gbrt 1995: n_train=951713 n_val=968118 n_test=98394 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 3}
+2026-12-15 13:41:48,359 models INFO gbrt 1996: n_train=1020094 n_val=998131 n_test=103935 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 2}
+2026-12-15 13:50:42,809 models INFO gbrt 1997: n_train=1095083 n_val=1027077 n_test=108049 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 88}
+2026-12-15 14:00:24,277 models INFO gbrt 1998: n_train=1170006 n_val=1060203 n_test=106783 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 15}
+2026-12-15 14:10:55,109 models INFO gbrt 1999: n_train=1246477 n_val=1090515 n_test=100964 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 4}
+2026-12-15 14:22:05,858 models INFO gbrt 2000: n_train=1329422 n_val=1108534 n_test=98810 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-12-15 14:34:07,745 models INFO gbrt 2001: n_train=1413607 n_val=1123159 n_test=92269 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-12-15 14:50:29,102 models INFO gbrt 2002: n_train=1495472 n_val=1133563 n_test=85997 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 14}
+2026-12-15 15:11:09,079 models INFO gbrt 2003: n_train=1576255 n_val=1138777 n_test=81129 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 2}
+2026-12-15 15:31:07,689 models INFO gbrt 2004: n_train=1656044 n_val=1140117 n_test=79924 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 6}
+2026-12-15 15:52:13,825 models INFO gbrt 2005: n_train=1737658 n_val=1138427 n_test=80320 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 5}
+2026-12-15 16:17:37,391 models INFO gbrt 2006: n_train=1824200 n_val=1132205 n_test=80634 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 74}
+2026-12-15 16:41:37,452 models INFO gbrt 2007: n_train=1919831 n_val=1117208 n_test=81731 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 16}
+2026-12-15 17:03:58,976 models INFO gbrt 2008: n_train=2018225 n_val=1100545 n_test=78419 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 37}
+2026-12-15 17:30:05,556 models INFO gbrt 2009: n_train=2122160 n_val=1075029 n_test=70232 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 2}
+2026-12-15 18:00:49,020 models INFO gbrt 2010: n_train=2230209 n_val=1037212 n_test=68376 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 10}
+2026-12-15 18:31:45,388 models INFO gbrt 2011: n_train=2336992 n_val=998805 n_test=67560 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 183}
+2026-12-15 19:05:25,598 models INFO gbrt 2012: n_train=2437956 n_val=965401 n_test=66484 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 26}
+2026-12-15 19:39:43,086 models INFO gbrt 2013: n_train=2536766 n_val=933075 n_test=65823 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 15}
+2026-12-15 20:13:59,177 models INFO gbrt 2014: n_train=2629035 n_val=906629 n_test=67723 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 7}
+2026-12-15 20:48:22,904 models INFO gbrt 2015: n_train=2715032 n_val=888355 n_test=69141 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 13}
+2026-12-15 21:24:58,423 models INFO gbrt 2016: n_train=2796161 n_val=876367 n_test=68420 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 12}
+2026-12-15 21:25:00,385 models INFO nn: compute device = cpu
+2026-12-15 21:48:04,184 models INFO enet: compute device = cpu
+2026-12-15 21:48:06,401 models INFO nn: compute device = cpu
+2026-12-15 21:58:41,081 models INFO nn 1987: n_train=475907 n_val=770570 n_test=82945 p=920 best={'l1': 0.001, 'learning_rate': 0.01}
+2026-12-15 22:13:21,401 models INFO nn 1988: n_train=534471 n_val=794951 n_test=84185 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-12-15 22:26:56,204 models INFO nn 1989: n_train=593333 n_val=820274 n_test=81865 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-12-15 22:40:31,760 models INFO nn 1990: n_train=652574 n_val=842898 n_test=80783 p=920 best={'l1': 0.0001, 'learning_rate': 0.001}
+2026-12-15 22:53:26,781 models INFO nn 1991: n_train=710546 n_val=865709 n_test=79789 p=920 best={'l1': 0.0001, 'learning_rate': 0.001}
+2026-12-15 23:09:53,181 models INFO nn 1992: n_train=767985 n_val=888059 n_test=81614 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-12-15 23:26:45,270 models INFO nn 1993: n_train=825896 n_val=911762 n_test=86542 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-12-15 23:46:38,699 models INFO nn 1994: n_train=887734 n_val=936466 n_test=95631 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 00:08:53,596 models INFO nn 1995: n_train=951713 n_val=968118 n_test=98394 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 00:31:45,793 models INFO nn 1996: n_train=1020094 n_val=998131 n_test=103935 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 00:57:18,497 models INFO nn 1997: n_train=1095083 n_val=1027077 n_test=108049 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 01:24:40,410 models INFO nn 1998: n_train=1170006 n_val=1060203 n_test=106783 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 01:53:15,039 models INFO nn 1999: n_train=1246477 n_val=1090515 n_test=100964 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 02:20:09,911 models INFO nn 2000: n_train=1329422 n_val=1108534 n_test=98810 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 02:48:23,709 models INFO nn 2001: n_train=1413607 n_val=1123159 n_test=92269 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 03:19:26,600 models INFO nn 2002: n_train=1495472 n_val=1133563 n_test=85997 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 03:51:57,737 models INFO nn 2003: n_train=1576255 n_val=1138777 n_test=81129 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 04:27:52,861 models INFO nn 2004: n_train=1656044 n_val=1140117 n_test=79924 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 05:04:59,983 models INFO nn 2005: n_train=1737658 n_val=1138427 n_test=80320 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 05:46:08,822 models INFO nn 2006: n_train=1824200 n_val=1132205 n_test=80634 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 06:24:48,522 models INFO nn 2007: n_train=1919831 n_val=1117208 n_test=81731 p=920 best={'l1': 1e-05, 'learning_rate': 0.01}
+2026-12-16 07:06:14,014 models INFO nn 2008: n_train=2018225 n_val=1100545 n_test=78419 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 07:51:54,647 models INFO nn 2009: n_train=2122160 n_val=1075029 n_test=70232 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 08:44:06,969 models INFO nn 2010: n_train=2230209 n_val=1037212 n_test=68376 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 09:34:42,524 models INFO nn 2011: n_train=2336992 n_val=998805 n_test=67560 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 10:19:41,221 models INFO nn 2012: n_train=2437956 n_val=965401 n_test=66484 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 11:15:06,376 models INFO nn 2013: n_train=2536766 n_val=933075 n_test=65823 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 12:08:09,182 models INFO nn 2014: n_train=2629035 n_val=906629 n_test=67723 p=920 best={'l1': 1e-05, 'learning_rate': 0.001}
+2026-12-16 12:56:57,137 models INFO nn 2015: n_train=2715032 n_val=888355 n_test=69141 p=920 best={'l1': 0.001, 'learning_rate': 0.01}
+2026-12-16 13:41:10,721 models INFO nn 2016: n_train=2796161 n_val=876367 n_test=68420 p=920 best={'l1': 0.0001, 'learning_rate': 0.01}
+2026-12-16 13:43:44,582 models INFO enet: compute device = cpu
+2026-12-16 13:43:46,583 models INFO nn: compute device = cpu
+2026-12-16 13:45:23,879 models INFO enet: compute device = cpu
+2026-12-16 13:45:25,578 models INFO nn: compute device = cpu

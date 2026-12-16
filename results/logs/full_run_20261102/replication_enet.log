@@ -1,0 +1,40 @@
+2026-11-02 04:51:22,579 panel INFO design: 3759996 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-11-02 04:51:25,286 models INFO enet: compute device = cuda
+2026-11-02 04:53:29,704 models INFO enet 1987: n_train=477360 n_val=773881 n_test=83323 p=920 best={'lambda': 0.01}
+2026-11-02 04:55:27,211 models INFO enet 1988: n_train=536058 n_val=798506 n_test=84713 p=920 best={'lambda': 0.032}
+2026-11-02 04:57:45,551 models INFO enet 1989: n_train=595067 n_val=824210 n_test=82317 p=920 best={'lambda': 0.032}
+2026-11-02 05:00:12,383 models INFO enet 1990: n_train=654492 n_val=847102 n_test=81176 p=920 best={'lambda': 0.032}
+2026-11-02 05:02:41,157 models INFO enet 1991: n_train=712707 n_val=870063 n_test=80129 p=920 best={'lambda': 0.032}
+2026-11-02 05:05:12,200 models INFO enet 1992: n_train=770389 n_val=892510 n_test=82064 p=920 best={'lambda': 0.032}
+2026-11-02 05:07:58,568 models INFO enet 1993: n_train=828528 n_val=916435 n_test=86820 p=920 best={'lambda': 0.032}
+2026-11-02 05:10:43,097 models INFO enet 1994: n_train=890586 n_val=941197 n_test=96020 p=920 best={'lambda': 0.032}
+2026-11-02 05:13:39,282 models INFO enet 1995: n_train=954878 n_val=972925 n_test=98881 p=920 best={'lambda': 0.1}
+2026-11-02 05:16:57,843 models INFO enet 1996: n_train=1023568 n_val=1003116 n_test=104468 p=920 best={'lambda': 0.1}
+2026-11-02 05:20:24,851 models INFO enet 1997: n_train=1098927 n_val=1032225 n_test=108716 p=920 best={'lambda': 0.1}
+2026-11-02 05:23:55,476 models INFO enet 1998: n_train=1174264 n_val=1065604 n_test=107686 p=920 best={'lambda': 0.1}
+2026-11-02 05:27:38,044 models INFO enet 1999: n_train=1251241 n_val=1096313 n_test=101881 p=920 best={'lambda': 0.1}
+2026-11-02 05:31:17,639 models INFO enet 2000: n_train=1334564 n_val=1114871 n_test=99693 p=920 best={'lambda': 0.0032}
+2026-11-02 05:35:18,579 models INFO enet 2001: n_train=1419277 n_val=1129851 n_test=93103 p=920 best={'lambda': 0.0032}
+2026-11-02 05:39:26,488 models INFO enet 2002: n_train=1501594 n_val=1140637 n_test=86606 p=920 best={'lambda': 0.0032}
+2026-11-02 05:43:51,009 models INFO enet 2003: n_train=1582770 n_val=1146067 n_test=81646 p=920 best={'lambda': 0.0032}
+2026-11-02 05:50:36,056 models INFO enet 2004: n_train=1662899 n_val=1147584 n_test=80294 p=920 best={'lambda': 0.0032}
+2026-11-02 06:26:09,023 models INFO enet 2005: n_train=1744963 n_val=1145814 n_test=80738 p=920 best={'lambda': 0.001}
+Running unchanged 03_replicate.py: --models enet
+2026-11-02 06:46:44,638 panel INFO design: 3759996 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-11-02 06:46:44,708 models INFO enet: compute device = cuda
+2026-11-02 06:50:29,559 models INFO enet 2006: n_train=1831783 n_val=1139732 n_test=81021 p=920 best={'lambda': 0.001}
+2026-11-02 06:54:12,216 models INFO enet 2007: n_train=1927803 n_val=1124733 n_test=82261 p=920 best={'lambda': 0.001}
+2026-11-02 06:57:34,042 models INFO enet 2008: n_train=2026684 n_val=1108113 n_test=78859 p=920 best={'lambda': 0.001}
+2026-11-02 07:01:51,929 models INFO enet 2009: n_train=2131152 n_val=1082504 n_test=70651 p=920 best={'lambda': 0.001}
+2026-11-02 07:05:33,043 models INFO enet 2010: n_train=2239868 n_val=1044439 n_test=68716 p=920 best={'lambda': 0.001}
+2026-11-02 07:09:55,059 models INFO enet 2011: n_train=2347554 n_val=1005469 n_test=67863 p=920 best={'lambda': 0.001}
+2026-11-02 07:14:18,821 models INFO enet 2012: n_train=2449435 n_val=971451 n_test=66810 p=920 best={'lambda': 0.0032}
+2026-11-02 07:18:39,327 models INFO enet 2013: n_train=2549128 n_val=938568 n_test=66099 p=920 best={'lambda': 0.0032}
+2026-11-02 07:23:16,468 models INFO enet 2014: n_train=2642231 n_val=911564 n_test=67983 p=920 best={'lambda': 0.0032}
+2026-11-02 07:27:53,979 models INFO enet 2015: n_train=2728837 n_val=892941 n_test=69436 p=920 best={'lambda': 0.0032}
+2026-11-02 07:32:54,592 models INFO enet 2016: n_train=2810483 n_val=880731 n_test=68782 p=920 best={'lambda': 0.0032}
+2026-11-02 07:33:17,924 pipeline INFO table tables/tuning_log.csv
+2026-11-02 07:33:20,442 pipeline INFO table tables/table1_r2_oos.csv
+2026-11-02 07:33:20,581 pipeline INFO table tables/diebold_mariano_vs_enet.csv
+2026-11-02 07:33:24,282 pipeline INFO table tables/decile_spread_performance.csv
+2026-11-02 07:33:24,732 03_replicate INFO replication done

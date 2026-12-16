@@ -1,0 +1,4 @@
+model,lambda
+enet,0.5
+gbrt,0.25
+nn,0.5

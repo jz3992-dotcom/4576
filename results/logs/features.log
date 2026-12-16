@@ -1,0 +1,54 @@
+2026-12-14 19:59:56,933 features INFO rank transform done: 45960 rows
+2026-12-14 19:59:56,956 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 19:59:56,977 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:00,220 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:00,238 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:00,253 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:07,603 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:07,624 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:07,642 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:07,821 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:07,838 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:07,855 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:08,076 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:08,094 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:08,109 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:08,318 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:08,335 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:08,351 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:19,721 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:19,739 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:19,755 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:20,520 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:20,538 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:20,554 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:23,454 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:23,471 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:23,487 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:00:23,706 features INFO rank transform done: 45960 rows
+2026-12-14 20:00:23,726 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:00:23,742 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:02:08,016 features INFO rank transform done: 45960 rows
+2026-12-14 20:02:08,045 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:02:08,068 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:02:08,248 features INFO rank transform done: 45960 rows
+2026-12-14 20:02:08,269 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:02:08,283 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:02:08,495 features INFO rank transform done: 45960 rows
+2026-12-14 20:02:08,515 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:02:08,532 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:02:08,754 features INFO rank transform done: 45960 rows
+2026-12-14 20:02:08,777 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:02:08,797 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:03:00,365 features INFO rank transform done: 45960 rows
+2026-12-14 20:03:00,384 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:03:00,402 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:03:01,187 features INFO rank transform done: 45960 rows
+2026-12-14 20:03:01,204 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:03:01,220 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:03:04,096 features INFO rank transform done: 45960 rows
+2026-12-14 20:03:04,113 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:03:04,127 features INFO panel: 45840 stock-months, 382 return months, 11 features
+2026-12-14 20:03:04,279 features INFO rank transform done: 45960 rows
+2026-12-14 20:03:04,297 features INFO dropped 0 rows without a valid next-month return
+2026-12-14 20:03:04,312 features INFO panel: 45840 stock-months, 382 return months, 11 features

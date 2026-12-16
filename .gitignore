@@ -17,5 +17,7 @@ __pycache__/
 # Committed outputs of the submitted run (everything else in results/ is regenerated)
 !results/replication/tables/*.csv
 !results/replication/figures/*.png
+!results/extension/tables/*.csv
+!results/extension/figures/*.png
 !results/logs/*.log
 !results/logs/full_run_20261102/*.log

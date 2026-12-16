@@ -1,0 +1,13 @@
+2026-12-14 19:37:25,396 panel INFO feature matrix: 3740948 x 168 -> /Users/jerry/Desktop/4576/IEOR4576_Group15_GKX_replication/data/processed/X.npy
+2026-12-14 19:37:29,846 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-14 20:06:38,458 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 06:49:33,881 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 12:37:48,271 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 12:38:17,623 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 12:40:07,565 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 12:43:00,772 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 12:44:59,278 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-15 21:48:03,479 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-16 13:43:43,937 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-16 13:45:23,325 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-12-16 13:50:15,901 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates

@@ -1,0 +1,23 @@
+2026-12-15 06:49:33,881 panel INFO design: 3740948 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+Traceback (most recent call last):
+  File "/Users/jerry/Desktop/4576/IEOR4576_Group15_GKX_replication/scripts/04_extend.py", line 59, in <module>
+    main()
+  File "/Users/jerry/Desktop/4576/IEOR4576_Group15_GKX_replication/scripts/04_extend.py", line 35, in main
+    preds = data.load(paths.PREDICTIONS / "baseline_test.parquet", period_cols=pp)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jerry/Desktop/4576/IEOR4576_Group15_GKX_replication/src/gkx/data.py", line 308, in load
+    df = pd.read_parquet(paths.resolve(path))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/pandas/io/parquet.py", line 667, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/pandas/io/parquet.py", line 267, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/pandas/io/parquet.py", line 140, in _get_path_or_handle
+    handles = get_handle(
+              ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/pandas/io/common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/jerry/Desktop/4576/IEOR4576_Group15_GKX_replication/results/predictions/baseline_test.parquet'

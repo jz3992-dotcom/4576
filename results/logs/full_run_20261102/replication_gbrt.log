@@ -1,0 +1,35 @@
+2026-11-02 04:50:20,806 panel INFO design: 3759996 rows, 94 characteristics, 8 macro, 74 industries -> 920 covariates
+2026-11-02 04:52:32,127 models INFO gbrt 1987: n_train=477360 n_val=773881 n_test=83323 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 1}
+2026-11-02 04:55:14,061 models INFO gbrt 1988: n_train=536058 n_val=798506 n_test=84713 p=920 best={'max_depth': 1, 'learning_rate': 0.01, 'n_trees': 11}
+2026-11-02 04:58:13,646 models INFO gbrt 1989: n_train=595067 n_val=824210 n_test=82317 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 2}
+2026-11-02 05:01:23,265 models INFO gbrt 1990: n_train=654492 n_val=847102 n_test=81176 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-11-02 05:04:36,051 models INFO gbrt 1991: n_train=712707 n_val=870063 n_test=80129 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 2}
+2026-11-02 05:07:57,736 models INFO gbrt 1992: n_train=770389 n_val=892510 n_test=82064 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-11-02 05:11:31,262 models INFO gbrt 1993: n_train=828528 n_val=916435 n_test=86820 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 15}
+2026-11-02 05:15:18,784 models INFO gbrt 1994: n_train=890586 n_val=941197 n_test=96020 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 4}
+2026-11-02 05:19:15,404 models INFO gbrt 1995: n_train=954878 n_val=972925 n_test=98881 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 6}
+2026-11-02 05:23:26,856 models INFO gbrt 1996: n_train=1023568 n_val=1003116 n_test=104468 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 2}
+2026-11-02 05:27:56,164 models INFO gbrt 1997: n_train=1098927 n_val=1032225 n_test=108716 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 84}
+2026-11-02 05:32:41,633 models INFO gbrt 1998: n_train=1174264 n_val=1065604 n_test=107686 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 21}
+2026-11-02 05:37:45,139 models INFO gbrt 1999: n_train=1251241 n_val=1096313 n_test=101881 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 4}
+2026-11-02 05:43:03,386 models INFO gbrt 2000: n_train=1334564 n_val=1114871 n_test=99693 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-11-02 05:48:42,446 models INFO gbrt 2001: n_train=1419277 n_val=1129851 n_test=93103 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-11-02 05:54:40,513 models INFO gbrt 2002: n_train=1501594 n_val=1140637 n_test=86606 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 5}
+2026-11-02 06:00:52,525 models INFO gbrt 2003: n_train=1582770 n_val=1146067 n_test=81646 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 1}
+2026-11-02 06:07:21,967 models INFO gbrt 2004: n_train=1662899 n_val=1147584 n_test=80294 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 4}
+2026-11-02 06:14:10,032 models INFO gbrt 2005: n_train=1744963 n_val=1145814 n_test=80738 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 8}
+2026-11-02 06:21:10,345 models INFO gbrt 2006: n_train=1831783 n_val=1139732 n_test=81021 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 8}
+2026-11-02 06:28:30,861 models INFO gbrt 2007: n_train=1927803 n_val=1124733 n_test=82261 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 7}
+2026-11-02 06:36:35,696 models INFO gbrt 2008: n_train=2026684 n_val=1108113 n_test=78859 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 38}
+2026-11-02 06:44:29,145 models INFO gbrt 2009: n_train=2131152 n_val=1082504 n_test=70651 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 3}
+2026-11-02 06:52:27,132 models INFO gbrt 2010: n_train=2239868 n_val=1044439 n_test=68716 p=920 best={'max_depth': 1, 'learning_rate': 0.01, 'n_trees': 112}
+2026-11-02 07:01:05,299 models INFO gbrt 2011: n_train=2347554 n_val=1005469 n_test=67863 p=920 best={'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 122}
+2026-11-02 07:09:42,854 models INFO gbrt 2012: n_train=2449435 n_val=971451 n_test=66810 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 19}
+2026-11-02 07:18:26,126 models INFO gbrt 2013: n_train=2549128 n_val=938568 n_test=66099 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 16}
+2026-11-02 07:27:31,483 models INFO gbrt 2014: n_train=2642231 n_val=911564 n_test=67983 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 12}
+2026-11-02 07:36:32,769 models INFO gbrt 2015: n_train=2728837 n_val=892941 n_test=69436 p=920 best={'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 26}
+2026-11-02 07:44:59,312 models INFO gbrt 2016: n_train=2810483 n_val=880731 n_test=68782 p=920 best={'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 8}
+2026-11-02 07:45:11,074 pipeline INFO table tables/tuning_log.csv
+2026-11-02 07:45:12,250 pipeline INFO table tables/table1_r2_oos.csv
+2026-11-02 07:45:13,849 pipeline INFO table tables/decile_spread_performance.csv
+2026-11-02 07:45:14,350 03_replicate INFO replication done
