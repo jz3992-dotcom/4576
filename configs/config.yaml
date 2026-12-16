@@ -1,0 +1,146 @@
+# IEOR 4576 Group 15 -- single source of all parameters.
+# Dates are month strings (YYYY-MM). "month" always means a calendar month period.
+# Sample splits are keyed on the RETURN month (t+1), not the feature month (t).
+
+seed: 4576
+
+compute:
+  device: auto              # auto = CUDA if available (ENet+H and NN1 on GPU), else CPU code;
+                            # "cpu" forces the NumPy code; "cuda" fails if no GPU is found
+  threads: 0                # LightGBM threads for GBRT+H; 0 = all cores
+
+wrds:
+  username: null            # null -> wrds library prompts / uses ~/.pgpass
+  # Legacy CRSP (SIZ) tables cover our 1957-2016 sample.
+  tables:
+    msf: crsp.msf
+    msenames: crsp.msenames
+    msedelist: crsp.msedelist
+    msi: crsp.msi
+    dsf: crsp.dsf
+    ff_monthly: ff.factors_monthly
+
+sample:
+  start: "1957-03"          # first return month
+  end: "2016-12"            # last return month
+  exchcd: [1, 2, 3, 31, 32, 33]   # NYSE, AMEX, NASDAQ (incl. when-issued codes)
+  shrcd: null               # null = all share codes, as in GKX
+  min_price: null           # null = keep stocks below $5, as in GKX
+
+returns:
+  # Missing DLRET is NOT treated as an observed zero. Options:
+  #   "log_only": keep RET, flag the row; "shumway": impute -0.30 for performance delistings
+  missing_dlret: log_only
+  shumway_codes: [500, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532,
+                  533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546,
+                  547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560,
+                  561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574,
+                  575, 576, 577, 578, 579, 580, 581, 582, 583, 584]
+  shumway_value: -0.30
+
+characteristics:
+  # "gkx_file": characteristic panel posted by the GKX authors (already lagged).
+  # "self_built": our own CRSP/Compustat construction (not implemented yet).
+  source: gkx_file
+  gkx_file:
+    path: data/raw/datashare.csv
+    id_col: permno
+    date_col: DATE          # integer YYYYMMDD
+    # true (datashare readme): the row dated 1957-03 pairs with the March 1957 return,
+    # i.e. characteristics are already lagged and DATE is the RETURN month.
+    # false: DATE is the month in which the characteristics are observed (t), and the
+    # row is matched with the return of the following month.
+    already_lagged: true
+    sic2_col: sic2
+    # Columns that are identifiers or not characteristics:
+    drop_cols: [permno, DATE, sic2]   # file has exactly permno, DATE, 94 chars, sic2
+  rank_to: [-1.0, 1.0]
+  impute: cross_sectional_median
+
+regime:
+  window_months: 12          # robustness: 6
+  annualize: true            # sigma_t = sqrt(12) * sd(last `window` monthly VW returns)
+  # Cutoff for test year Y = median of sigma over feature months in
+  # [history_start, Dec of Y-1]. Frozen during year Y.
+  history_start: "1957-03"
+
+splits:
+  initial_train: ["1957-03", "1974-12"]
+  initial_val: ["1975-01", "1986-12"]
+  test: ["1987-01", "2016-12"]
+  val_years: 12             # validation window rolls forward, length fixed
+  refit_on_train_val: false # GKX style: fit on train only, tune on val
+
+models:
+  # Hyperparameters follow GKX Internet Appendix Table A.5 ("Hyperparameters For All
+  # Methods"). Grids inside the stated ranges are our choice where the table gives
+  # only a range.
+  covariates: gkx_920        # z = x (x) c (94 x 9) + 74 industry dummies = 920
+  huber_quantile: 0.999      # Table A.5: Huber xi = 99.9% quantile. Our reading: the
+                             # 99.9% quantile of |excess return| in the training sample.
+  elastic_net:               # ENet+H: Huber loss, rho = 0.5, lambda in (1e-4, 1e-1)
+    loss: huber
+    rho: 0.5                 # GKX penalty: lambda*(1-rho)*sum|theta| + 0.5*lambda*rho*sum theta^2
+    lambda: [1.0e-4, 3.2e-4, 1.0e-3, 3.2e-3, 1.0e-2, 3.2e-2, 1.0e-1]
+    solver: accelerated_proximal_gradient   # Internet Appendix Algorithm 1
+    max_iter: 3000
+    tol: 1.0e-10
+  gbrt:                      # GBRT+H: Huber loss, depth 1~2, #trees 1~1000, LR {0.01, 0.1}
+    loss: huber
+    # "exact_huber" (default): custom LightGBM objective matching the paper's Huber
+    # gradient exactly -- fixes the documented GBRT+H discrepancy (gradient 2*clip vs
+    # clip, Hessian 2 vs fixed-1; docs/reproduction_audit). "lightgbm_builtin": the
+    # original LightGBM objective="huber", kept only to ablate this factor on the real
+    # data with scripts/ablate_gbrt.py -- not for the submitted run.
+    objective: exact_huber
+    max_depth: [1, 2]
+    learning_rate: [0.01, 0.1]
+    max_trees: 1000          # every tree count 1..1000 is scored on validation
+  nn:                        # NN1 (l2 loss): 32 ReLU units, batch norm
+    hidden: [32]
+    l1: [1.0e-5, 1.0e-4, 1.0e-3]       # Table A.5: lambda_1 in (1e-5, 1e-3)
+    learning_rate: [1.0e-3, 1.0e-2]    # Table A.5: LR in {0.001, 0.01}
+    batch_size: 10000
+    max_epochs: 100
+    patience: 5
+    n_ensemble: 10
+  loss: huber                # kept for backward compatibility; see per-model `loss`
+
+evaluation:
+  newey_west_lags: auto     # auto = floor(4 * (T/100)^(2/9))
+  size_subsamples: 1000     # top/bottom N stocks by market equity
+
+portfolio:
+  n_groups: 10
+  weighting: value          # value | equal
+  liquid_universe_nyse_pct: 0.20   # exclude ME below NYSE 20th percentile
+  buffer_exit_groups: 3      # leave long leg only when outside top 3 deciles
+  smoothing_lambda: [0.25, 0.5, 0.75]  # chosen on validation period
+  flat_costs_bps: [0, 5, 10]
+  spread_estimator: abdi_ranaldo
+  daily_start_year: 1974     # spreads needed from the first validation period (lambda choice)
+  spread_variant: monthly    # monthly | two_day_corrected
+  annualize_sharpe: 12
+
+extension:
+  # --- E1 (proposal eq. 4): market-volatility interaction features. Named
+  # "e2_interactions" here for historical reasons inside this codebase; see
+  # report/replication_report.md section "Extensions (E1-E3)" for the mapping to the
+  # proposal's own E1/E2/E3 numbering.
+  e2_interactions: true      # sigma_t * characteristics (standardized with pre-test stats)
+  e2_regime_specific: true   # supplementary (not in the proposal): separate models on
+                             # high/low training months, kept as a robustness check
+  # --- E2 (proposal eq. 5-6): volatility-weighted training objective, chosen once per
+  # model on the first validation fold (gkx.pipeline.e2_weighted).
+  e2_alpha_grid: [0, 0.5, 1, 2]
+  # --- E3 (proposal eq. 7-8): turnover-penalized long-short portfolio optimization,
+  # chosen once per model on the first validation fold (gkx.pipeline.e3_optimize).
+  # This is IN ADDITION to the existing turnover-reduction heuristics (buffer rule,
+  # forecast smoothing) that scripts/04_extend.py already runs via e3_costs.
+  e3_optimize: true
+  e3_lambda_grid: [0, 5, 20, 100]   # turnover-penalty weight (bps-equivalent units,
+                                    # since cost c_i is itself in return units); 0 is
+                                    # the "unpenalized optimization comparator"
+  e3_position_cap: 0.05             # predeclared individual-position limit |w_i| <= 5%
+  e3_universe: liquid                # liquid | full; liquid controls the LP solve count
+                                      # per the proposal's own feasibility allowance (sec 4)

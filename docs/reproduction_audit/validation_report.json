@@ -1,0 +1,1150 @@
+{
+  "created_at": "2026-11-02T10:30:12.151452-05:00",
+  "scope": "1987–2016 年 30 个年度窗口，ENet+H、GBRT+H、NN1 的基准运行结果；不包含 E2 扩展结果。",
+  "delivery_status": "现有实现的基准全量运行存档，文件完整性检查通过；GBRT 结果待核查，NN 结构与论文不一致。",
+  "paper_reproduction_status": "全量运行完成不代表论文数值复现通过。GBRT 与 NN 不能标作严格复现通过。GBRT 本次全样本 OOS R² 为负；NN 的 BatchNorm/ReLU 顺序与论文不同。",
+  "training_checkpoints": {
+    "count": 90,
+    "per_model": 30,
+    "details": [
+      {
+        "model": "enet",
+        "year": 1987,
+        "test_rows": 83323,
+        "validation_rows": 773881,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1988,
+        "test_rows": 84713,
+        "validation_rows": 798506,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1989,
+        "test_rows": 82317,
+        "validation_rows": 824210,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1990,
+        "test_rows": 81176,
+        "validation_rows": 847102,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1991,
+        "test_rows": 80129,
+        "validation_rows": 870063,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1992,
+        "test_rows": 82064,
+        "validation_rows": 892510,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1993,
+        "test_rows": 86820,
+        "validation_rows": 916435,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1994,
+        "test_rows": 96020,
+        "validation_rows": 941197,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1995,
+        "test_rows": 98881,
+        "validation_rows": 972925,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1996,
+        "test_rows": 104468,
+        "validation_rows": 1003116,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1997,
+        "test_rows": 108716,
+        "validation_rows": 1032225,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1998,
+        "test_rows": 107686,
+        "validation_rows": 1065604,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 1999,
+        "test_rows": 101881,
+        "validation_rows": 1096313,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2000,
+        "test_rows": 99693,
+        "validation_rows": 1114871,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2001,
+        "test_rows": 93103,
+        "validation_rows": 1129851,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2002,
+        "test_rows": 86606,
+        "validation_rows": 1140637,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2003,
+        "test_rows": 81646,
+        "validation_rows": 1146067,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2004,
+        "test_rows": 80294,
+        "validation_rows": 1147584,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2005,
+        "test_rows": 80738,
+        "validation_rows": 1145814,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2006,
+        "test_rows": 81021,
+        "validation_rows": 1139732,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2007,
+        "test_rows": 82261,
+        "validation_rows": 1124733,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2008,
+        "test_rows": 78859,
+        "validation_rows": 1108113,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2009,
+        "test_rows": 70651,
+        "validation_rows": 1082504,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2010,
+        "test_rows": 68716,
+        "validation_rows": 1044439,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2011,
+        "test_rows": 67863,
+        "validation_rows": 1005469,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2012,
+        "test_rows": 66810,
+        "validation_rows": 971451,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2013,
+        "test_rows": 66099,
+        "validation_rows": 938568,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2014,
+        "test_rows": 67983,
+        "validation_rows": 911564,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2015,
+        "test_rows": 69436,
+        "validation_rows": 892941,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "enet",
+        "year": 2016,
+        "test_rows": 68782,
+        "validation_rows": 880731,
+        "tuning_rows": 7,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1987,
+        "test_rows": 83323,
+        "validation_rows": 773881,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1988,
+        "test_rows": 84713,
+        "validation_rows": 798506,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1989,
+        "test_rows": 82317,
+        "validation_rows": 824210,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1990,
+        "test_rows": 81176,
+        "validation_rows": 847102,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1991,
+        "test_rows": 80129,
+        "validation_rows": 870063,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1992,
+        "test_rows": 82064,
+        "validation_rows": 892510,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1993,
+        "test_rows": 86820,
+        "validation_rows": 916435,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1994,
+        "test_rows": 96020,
+        "validation_rows": 941197,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1995,
+        "test_rows": 98881,
+        "validation_rows": 972925,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1996,
+        "test_rows": 104468,
+        "validation_rows": 1003116,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1997,
+        "test_rows": 108716,
+        "validation_rows": 1032225,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1998,
+        "test_rows": 107686,
+        "validation_rows": 1065604,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 1999,
+        "test_rows": 101881,
+        "validation_rows": 1096313,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2000,
+        "test_rows": 99693,
+        "validation_rows": 1114871,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2001,
+        "test_rows": 93103,
+        "validation_rows": 1129851,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2002,
+        "test_rows": 86606,
+        "validation_rows": 1140637,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2003,
+        "test_rows": 81646,
+        "validation_rows": 1146067,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2004,
+        "test_rows": 80294,
+        "validation_rows": 1147584,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2005,
+        "test_rows": 80738,
+        "validation_rows": 1145814,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2006,
+        "test_rows": 81021,
+        "validation_rows": 1139732,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2007,
+        "test_rows": 82261,
+        "validation_rows": 1124733,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2008,
+        "test_rows": 78859,
+        "validation_rows": 1108113,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2009,
+        "test_rows": 70651,
+        "validation_rows": 1082504,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2010,
+        "test_rows": 68716,
+        "validation_rows": 1044439,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2011,
+        "test_rows": 67863,
+        "validation_rows": 1005469,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2012,
+        "test_rows": 66810,
+        "validation_rows": 971451,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2013,
+        "test_rows": 66099,
+        "validation_rows": 938568,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2014,
+        "test_rows": 67983,
+        "validation_rows": 911564,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2015,
+        "test_rows": 69436,
+        "validation_rows": 892941,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "gbrt",
+        "year": 2016,
+        "test_rows": 68782,
+        "validation_rows": 880731,
+        "tuning_rows": 4,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1987,
+        "test_rows": 83323,
+        "validation_rows": 773881,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1988,
+        "test_rows": 84713,
+        "validation_rows": 798506,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1989,
+        "test_rows": 82317,
+        "validation_rows": 824210,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1990,
+        "test_rows": 81176,
+        "validation_rows": 847102,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1991,
+        "test_rows": 80129,
+        "validation_rows": 870063,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1992,
+        "test_rows": 82064,
+        "validation_rows": 892510,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1993,
+        "test_rows": 86820,
+        "validation_rows": 916435,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1994,
+        "test_rows": 96020,
+        "validation_rows": 941197,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1995,
+        "test_rows": 98881,
+        "validation_rows": 972925,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1996,
+        "test_rows": 104468,
+        "validation_rows": 1003116,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1997,
+        "test_rows": 108716,
+        "validation_rows": 1032225,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1998,
+        "test_rows": 107686,
+        "validation_rows": 1065604,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 1999,
+        "test_rows": 101881,
+        "validation_rows": 1096313,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2000,
+        "test_rows": 99693,
+        "validation_rows": 1114871,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2001,
+        "test_rows": 93103,
+        "validation_rows": 1129851,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2002,
+        "test_rows": 86606,
+        "validation_rows": 1140637,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2003,
+        "test_rows": 81646,
+        "validation_rows": 1146067,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2004,
+        "test_rows": 80294,
+        "validation_rows": 1147584,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2005,
+        "test_rows": 80738,
+        "validation_rows": 1145814,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2006,
+        "test_rows": 81021,
+        "validation_rows": 1139732,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2007,
+        "test_rows": 82261,
+        "validation_rows": 1124733,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2008,
+        "test_rows": 78859,
+        "validation_rows": 1108113,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2009,
+        "test_rows": 70651,
+        "validation_rows": 1082504,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2010,
+        "test_rows": 68716,
+        "validation_rows": 1044439,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2011,
+        "test_rows": 67863,
+        "validation_rows": 1005469,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2012,
+        "test_rows": 66810,
+        "validation_rows": 971451,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2013,
+        "test_rows": 66099,
+        "validation_rows": 938568,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2014,
+        "test_rows": 67983,
+        "validation_rows": 911564,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2015,
+        "test_rows": 69436,
+        "validation_rows": 892941,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      },
+      {
+        "model": "nn",
+        "year": 2016,
+        "test_rows": 68782,
+        "validation_rows": 880731,
+        "tuning_rows": 6,
+        "test_months": 12,
+        "validation_months": 144,
+        "finite_predictions": true,
+        "unique_stock_months": true
+      }
+    ]
+  },
+  "merged_predictions": {
+    "test": {
+      "rows": 7526265,
+      "finite_predictions": true,
+      "counts_match_all_checkpoints": true,
+      "rows_by_model": {
+        "enet": 2508755,
+        "gbrt": 2508755,
+        "nn": 2508755
+      },
+      "year_range": [
+        1987,
+        2016
+      ],
+      "folds_per_model": 30,
+      "months_per_model": 360
+    },
+    "val": {
+      "rows": 89877468,
+      "finite_predictions": true,
+      "counts_match_all_checkpoints": true,
+      "rows_by_model": {
+        "enet": 29959156,
+        "gbrt": 29959156,
+        "nn": 29959156
+      },
+      "year_range": [
+        1987,
+        2016
+      ],
+      "folds_per_model": 30
+    }
+  },
+  "tuning_grid_rows_per_fold": {
+    "enet": 7,
+    "gbrt": 4,
+    "nn": 6
+  },
+  "tuning_total_rows": 510,
+  "accuracy_table": [
+    {
+      "model": "enet",
+      "sample": "all",
+      "r2_oos_pct": 0.1792706854113701,
+      "rmse": 0.1854192518233003,
+      "n_stock_months": 2508755,
+      "n_months": 360,
+      "gkx_label": "ENet+H",
+      "gkx_r2_pct": 0.11
+    },
+    {
+      "model": "enet",
+      "sample": "top1000",
+      "r2_oos_pct": 0.0438303843963039,
+      "rmse": 0.1051456650312634,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "ENet+H",
+      "gkx_r2_pct": 0.25
+    },
+    {
+      "model": "enet",
+      "sample": "bottom1000",
+      "r2_oos_pct": 0.2832385072521037,
+      "rmse": 0.3073575549479921,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "ENet+H",
+      "gkx_r2_pct": 0.2
+    },
+    {
+      "model": "gbrt",
+      "sample": "all",
+      "r2_oos_pct": -0.1401087295707537,
+      "rmse": 0.1857156421617199,
+      "n_stock_months": 2508755,
+      "n_months": 360,
+      "gkx_label": "GBRT+H",
+      "gkx_r2_pct": 0.34
+    },
+    {
+      "model": "gbrt",
+      "sample": "top1000",
+      "r2_oos_pct": -0.432009975947567,
+      "rmse": 0.1053956403343071,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "GBRT+H",
+      "gkx_r2_pct": 0.52
+    },
+    {
+      "model": "gbrt",
+      "sample": "bottom1000",
+      "r2_oos_pct": -0.0488099819538456,
+      "rmse": 0.3078688671415051,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "GBRT+H",
+      "gkx_r2_pct": 0.32
+    },
+    {
+      "model": "nn",
+      "sample": "all",
+      "r2_oos_pct": 0.4435860291871596,
+      "rmse": 0.1851736032516685,
+      "n_stock_months": 2508755,
+      "n_months": 360,
+      "gkx_label": "NN1",
+      "gkx_r2_pct": 0.33
+    },
+    {
+      "model": "nn",
+      "sample": "top1000",
+      "r2_oos_pct": 0.2822732617733581,
+      "rmse": 0.1050201790079033,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "NN1",
+      "gkx_r2_pct": 0.49
+    },
+    {
+      "model": "nn",
+      "sample": "bottom1000",
+      "r2_oos_pct": 0.6641840908458319,
+      "rmse": 0.3067698977617769,
+      "n_stock_months": 360000,
+      "n_months": 360,
+      "gkx_label": "NN1",
+      "gkx_r2_pct": 0.38
+    }
+  ],
+  "limitations": [
+    "完整性检查验证年份、月份、标签、有限预测值、记录数、调参网格数量和文件 CRC；不等于验证论文方法的全部实现细节或数值一致性。",
+    "检查点存储预测、调参记录及验证集预测，不是训练后模型权重。",
+    "baseline_val 包含每个年度窗口的验证预测，跨窗口重复的股票月份是正常的。",
+    "E2 扩展已按用户要求暂停，当前交付不包含任何 E2 文件。"
+  ],
+  "validation_reused_at": "2026-11-02T10:34:00.337391-05:00",
+  "known_method_audit": {
+    "neural_net": "论文附录 B.3 的 BatchNorm 在 ReLU 之后；当前代码为 Linear -> BatchNorm -> ReLU，属于已确认结构差异。",
+    "gbrt": "负 R² 已独立评分复算确认；实现差异及未确定原因详见所附审查记录。",
+    "common_features": "秩变换公式与附录 A.1 有限样本下不同，影响尚待单独评估。",
+    "audit_files": [
+      "BASELINE_REPRODUCTION_AUDIT_20261102.txt",
+      "baseline_metric_audit.json"
+    ],
+    "corrected_rerun": false
+  }
+}

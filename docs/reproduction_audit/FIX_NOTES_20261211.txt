@@ -1,0 +1,67 @@
+GBRT+H 修复与进一步核查（2026-12-11）
+接续 BASELINE_REPRODUCTION_AUDIT_20261102.txt 第三节列出的未定位原因，针对教授反馈逐项处理。
+
+一、已修复并验证的一项
+BASELINE_REPRODUCTION_AUDIT 第三节第2点：论文 Huber 负梯度应为 2*clip(residual,-xi,xi)
+（Internet Appendix 式(6)/Algorithm 4），LightGBM 内置 objective="huber" 实际使用
+clip(residual,-alpha,alpha)，Hessian 固定为1。
+现状：src/gkx/models.py 新增 _huber_fobj，作为自定义 LightGBM 目标函数，梯度/Hessian
+严格按论文公式实现（与 ENet+H 共用的 _huber_psi 一致）。configs/config.yaml 新增
+models.gbrt.objective，默认 exact_huber（新实现），保留 lightgbm_builtin（原实现）供
+对照。
+
+二、核查结论：该梯度差异不是（也不可能是）负 R2 的原因
+进一步推导并用代码验证：LightGBM 默认 lambda_l2=0 时，每个叶子的牛顿步长
+-sum(grad)/sum(hess) 对 (grad,hess) 的同比例缩放不变。本次 2*clip 与原 clip、
+Hessian=2 与原 Hessian=1 恰好是同一常数（2倍）的缩放，因此两种实现训练出的树在数值上
+完全相同。
+验证方式：
+  1. tests/test_units.py::test_gbrt_objective_variants_are_equivalent_under_default_regularization
+     合成数据上直接验证两种 objective 预测值一致（允许误差 1e-4）。
+  2. scripts/ablate_gbrt.py 新增脚本，可在真实数据的单个测试年份上重跑验证；本次在沙盒
+     合成数据上冒烟测试通过，两种 objective 的 R2_oos 完全一致。
+  3. 本环境没有 WRDS/真实数据，也没有论文规模所需的算力（README：GBRT+H 全量约
+     2.9 小时，32 核），因此未能在真实数据上重新核验绝对数值；执行者需在自己的机器上用
+     `python scripts/ablate_gbrt.py` 核验一个测试年份，确认与本记录一致。
+结论：该项差异已修复（代码更贴近论文表述），但不解释负 R2；原因仍然 open。
+
+三、尚未解决、新增的核查工具
+scripts/ablate_gbrt.py：在真实数据的单个测试年份上（分钟级，而非全量的小时级）对照：
+  1. exact_huber vs lightgbm_builtin（预期一致，见上）
+  2. max_bin 255 vs 1023（直方图近似程度的间接代理；论文 Algorithm 2 描述的精确阈值搜索
+     在当前规模下用 LightGBM 无法实现，这是不可避免的、已记录的近似）
+  3. 每个 (depth, learning_rate) 网格点的验证集 MSE 曲线与最终选中的树数（回应教授反馈
+     "tree count" 一项）
+  4. sklearn.ensemble.GradientBoostingRegressor（精确分割搜索）作为交叉核对，附带说明：
+     sklearn 的 Huber alpha 是每轮根据当前残差重新估计的分位数比例，不是论文式的固定 xi，
+     因此只能作为方向性参考，不是完全等价的模型（回应教授反馈 "sklearn GBRT" 一项）
+执行者应在真实数据上运行该脚本，记录哪一项（如果有）能让 R2_oos 明显转正，再决定是否需要
+进一步修改实现。
+
+四、大盘股（Top 1000）R2 差距的核查
+未发现 evaluation.size_subsample_mask 或 me（市值）计算存在错误：me 直接由 CRSP
+价格 x 流通股数在特征月 t 独立计算，不依赖特征文件覆盖的股票范围，排除了"覆盖股票数更
+少导致 Top 1000 失真"这一假设。
+最可能的原因（report/replication_report.md §5.6 已写入，带假设标注，未在真实数据上确认）：
+已记录的秩变换公式差异 2(rank-1)/(N-1)-1 对比论文 2*rank/(N+1)-1，二者仅在"每月截面
+两端"有差异——而最大市值的股票在市值相关特征（如 mvel1）的秩恰好落在截面的最上端，
+即与"Top 1000"几乎重合，使得一个在全样本层面被判定为"影响很小"的差异，恰好集中体现在
+这个子样本上。次要原因：等权重训练损失下，无价格/交易所过滤的全样本面板中小盘股数量占
+绝对多数，模型（尤其 NN1 仅 32 个隐藏单元）容量有限，拟合会偏向数量占优的小盘股。
+
+五、其他本次处理项
+scripts/01_get_data_standalone.py（与 01_get_data.py 重复，且未被 Makefile/README/
+RUNBOOK 引用）已删除。
+测试套件新增 3 个（test_huber_fobj_matches_closed_form_derivative、
+test_gbrt_objective_variants_are_equivalent_under_default_regularization、
+test_gbrt_unknown_objective_rejected），全部 25 个测试通过（含原有 22 个）。
+
+依据
+本次代码：src/gkx/models.py（_huber_fobj、gbrt）、configs/config.yaml、
+scripts/ablate_gbrt.py、tests/test_units.py。
+延续依据：docs/reproduction_audit/BASELINE_REPRODUCTION_AUDIT_20261102.txt、
+docs/input_audit.md。
+LightGBM 4.6.0 源码（叶子取值公式 CalculateSplittedLeafOutput：
+ret = -sum_gradients / (sum_hessians + lambda_l2)，默认 lambda_l2=0）：
+https://raw.githubusercontent.com/microsoft/LightGBM/v4.6.0/src/treelearner/feature_histogram.hpp
+（第717-726行）；regression_objective.hpp 为上次核查已引用。
